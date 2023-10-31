@@ -5,12 +5,12 @@ The Fester Forest is a dimension mod I created with the hope of introducing some
 Here is a quick roadmap of my upcoming updates for the mod!
 
 Currently working on:
-Ocean Update
+Frozen Update
 
 Planned:
-Frozen Update
-Underground Update
-Sky Update
-Necromancer Update
+- Underground Update
+- Desert Update
+- Sky Update
+- Necromancer Update
 
 These update names are, of course, subject to change.
